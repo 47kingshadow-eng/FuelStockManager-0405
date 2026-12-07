@@ -1,0 +1,4 @@
+- [x] Confirmer la règle de stock, l’historique et le format RECH à partir de la demande.
+- [x] Partager le calcul chronologique et valider les mutations par cycle ; garder les cumuls.
+- [x] Afficher et exporter le reliquat avant/après, et générer la référence lors de la saisie.
+- [x] Tester le scénario, les corrections, les rôles et la modification d’identifiant en base isolée ; vérifier l’aperçu.
